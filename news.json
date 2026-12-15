@@ -13,10 +13,13 @@
       "text": "Insère un disque Cosmos et ton jeu s'affiche tout seul, avec son petit effet d'insertion.",
       "image": "",
       "color": "#c2307a"
-    }
+    },
+    {
       "title": "StarlightOS alpha 0.0.0.1",
       "date": "2026-12-15",
       "text": "L'OS cosmos est dès maintenant disponible en version alpha !",
       "image": "",
       "color": "#2a8fb0"
+    }
+  ]
 }
