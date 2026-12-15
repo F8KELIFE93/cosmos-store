@@ -1,0 +1,18 @@
+{
+  "news": [
+    {
+      "title": "La boutique Cosmos arrive",
+      "date": "2026-12-15",
+      "text": "Jeux, applications et nouvelles : tout se trouve maintenant au même endroit, directement dans le menu.",
+      "image": "",
+      "color": "#2a8fb0"
+    },
+    {
+      "title": "La barre Disque est là",
+      "date": "2026-12-14",
+      "text": "Insère un disque Cosmos et ton jeu s'affiche tout seul, avec son petit effet d'insertion.",
+      "image": "",
+      "color": "#c2307a"
+    }
+  ]
+}

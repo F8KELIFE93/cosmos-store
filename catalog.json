@@ -1,0 +1,33 @@
+{
+  "games": [
+    {
+      "id": "neon-racer",
+      "name": "Neon Racer",
+      "price": "0",
+      "description": "Course futuriste dans une ville néon.",
+      "image": "media/games/neon-racer.png",
+      "color": "#c2307a",
+      "download": "https://github.com/TONPSEUDO/cosmos-store/releases/download/v1/neon-racer.zip",
+      "sha256": "A_REMPLIR"
+    },
+    {
+      "id": "laina-quest",
+      "name": "Laina Quest",
+      "price": "0",
+      "description": "L'aventure de Laïna dans un monde futuriste.",
+      "image": "media/games/laina-quest.png",
+      "color": "#2a8fb0",
+      "download": "https://github.com/TONPSEUDO/cosmos-store/releases/download/v1/laina-quest.zip",
+      "sha256": "A_REMPLIR"
+    }
+  ],
+  "apps": [
+    {
+      "id": "retroarch",
+      "name": "RetroArch",
+      "price": "0",
+      "description": "Émulateur libre pour jouer à tes propres jeux rétro.",
+      "color": "#4a5aa0"
+    }
+  ]
+}
